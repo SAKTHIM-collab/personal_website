@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sakthi Murugesan K — Supply Chain Analyst Portfolio. B.Tech Chemical Engineering, NIT Trichy.">
+    <title>Sakthi Murugesan K | Supply Chain Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SM<span class="logo-dot">.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#internship" class="nav-link">Internship</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-fade-up">
+                <span class="badge-line"></span>
+                <span class="badge-text">Supply Chain & Operations</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-name reveal-fade-up delay-100">Sakthi Murugesan K</h1>
+            <p class="hero-title reveal-fade-up delay-200">Supply Chain Analyst <span class="title-separator">|</span> B.Tech Chemical Engineering</p>
+            <p class="hero-subtitle reveal-fade-up delay-300">National Institute of Technology, Tiruchirapalli — CGPA 8.88</p>
+            <div class="hero-cta reveal-fade-up delay-400">
+                <a href="#contact" class="cta-primary">Get In Touch</a>
+                <a href="#projects" class="cta-secondary">View Projects</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator reveal-fade-up delay-600">
+            <span class="scroll-text">Scroll</span>
+            <span class="scroll-line"></span>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Profile</span>
+                <h2 class="section-title">About</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-col reveal-slide-left">
+                    <img src="profile.png" alt="Sakthi Murugesan K" class="profile-image">
+                </div>
+                <div class="about-text-col reveal-slide-right">
+                    <p class="about-lead">
+                        A results-driven Chemical Engineering undergraduate at <strong>NIT Trichy</strong> with a sharp focus on
+                        <strong>supply chain analytics</strong>, <strong>inventory optimization</strong> and
+                        <strong>operations management</strong>. Blending analytical rigor with hands-on leadership
+                        experience across large-scale events and technical projects.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">8.88</span>
+                            <span class="stat-label">CGPA</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">97.2<span class="stat-unit">%</span></span>
+                            <span class="stat-label">Class XII</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10K<span class="stat-unit">+</span></span>
+                            <span class="stat-label">Event Attendees Managed</span>
+                        </div>
+                    </div>
+                    <div class="about-links">
+                        <a href="https://www.linkedin.com/in/sakthi-m-6593a4323/" target="_blank" rel="noopener noreferrer" class="about-link-item" aria-label="LinkedIn Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/SAKTHIM-collab" target="_blank" rel="noopener noreferrer" class="about-link-item" aria-label="GitHub Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section education" id="education">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Academic</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="education-list">
+                <div class="education-card reveal-slide-up delay-100">
+                    <div class="edu-timeline-dot"></div>
+                    <div class="edu-content">
+                        <span class="edu-duration">Aug 2024 — Present</span>
+                        <h3 class="edu-degree">Bachelor of Technology in Chemical Engineering</h3>
+                        <p class="edu-school">
+                            <span class="hover-image-trigger">
+                                National Institute of Technology, Tiruchirapalli
+                                <img src="classpic.jpeg" alt="NIT Trichy Campus" class="hover-popup-image">
+                            </span>
+                        </p>
+                        <p class="edu-cgpa">CGPA: <strong>8.88</strong></p>
+                    </div>
+                </div>
+                <div class="education-card reveal-slide-up delay-200">
+                    <div class="edu-timeline-dot"></div>
+                    <div class="edu-content">
+                        <span class="edu-duration">Mar 2023 — May 2024</span>
+                        <h3 class="edu-degree">CBSE — 12th Board Exam (AISSCE)</h3>
+                        <p class="edu-school">Bharathi Vidyalaya Senior Secondary School, Chennai</p>
+                        <p class="edu-cgpa">Score: <strong>97.2%</strong> — Awarded School-First Rank</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section internship" id="internship">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Industry</span>
+                <h2 class="section-title">Internship</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="exp-card internship-card reveal-slide-up delay-100">
+                <div class="exp-layout">
+                    <div class="exp-content">
+                        <div class="exp-card-header">
+                            <div>
+                                <h3 class="exp-role">Winter Internship</h3>
+                                <p class="exp-org">Chennai Petroleum Corporation Limited (CPCL)</p>
+                            </div>
+                            <span class="exp-duration">Nov 2025 — Dec 2025</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Analyzed process parameters in <strong>CDU and DHDT units</strong> to identify key variables affecting BS-VI fuel compliance.</li>
+                            <li>Studied reactor performance and separation efficiency to understand optimization opportunities in hydroprocessing units.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-visuals">
+                        <img src="cpcl_pic.jpeg" alt="CPCL Plant" class="exp-img-bottom">
+<video class="exp-img-top" autoplay loop muted playsinline>
+                            <source src="cpcl.mp4" type="video/mp4">
+                            <img src="" alt="cpclvid">
+                        </video>
+                                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section experience" id="experience">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Leadership</span>
+                <h2 class="section-title">Experience & Leadership</h2>
+                <div class="section-underline"></div>
+            </div>
+
+            <div class="exp-card reveal-slide-up delay-100">
+                <div class="exp-layout">
+                    <div class="exp-content">
+                        <div class="exp-card-header">
+                            <div>
+                                <h3 class="exp-role">Head of Proshows & Informals Team</h3>
+                                <p class="exp-org">NITTFEST — Premier Annual Inter-Departmental Cultural Festival</p>
+                            </div>
+                            <span class="exp-duration">Oct 2025 — Present</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Formulated procurement strategies and negotiated binding performance contracts, enforcing strict <strong>24/7 SLAs</strong> for high-profile artists and external agencies.</li>
+                            <li>Led capacity planning and queue management to scale venue throughput for live events of <strong>10,000+ attendees</strong>, driving optimal asset utilization and revenue from Workshops and Informals.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-visuals">
+                        <img src="amala_paulGL.jpeg" alt="NITTFEST Event" class="exp-img-bottom">
+                        <video class="exp-img-top" autoplay loop muted playsinline>
+                            <source src="proshow.mp4" type="video/mp4">
+                            <img src="https://instagram.fmaa6-1.fna.fbcdn.net/v/t51.82787-15/654446552_18355223845224816_5954624846128848992_n.webp?_nc_cat=108&ig_cache_key=Mzg1NDg4NjQ0NzIyODY4NTI4NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=ynDCQ2UTXwoQ7kNvwEqliRN&_nc_oc=Adq33iQRQGDlM9Di9Owyg2S58hYb7q6GWLyO3_MyASAJWi5hoPjrxiwEkS24q-fJCTs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmaa6-1.fna&_nc_gid=Qw3bleQaV6KvHyhYuHJ6qw&_nc_ss=7a22e&oh=00_Af62KHOddj5DpuBs_YJK5wpJeNK-2zW9Z2nHNxfH990kXA&oe=6A05007B" alt="Artist Management">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-card reveal-slide-up delay-200">
+                <div class="exp-layout">
+                    <div class="exp-content">
+                        <div class="exp-card-header">
+                            <div>
+                                <h3 class="exp-role">Manager of Public Relations Team</h3>
+                                <p class="exp-org">FESTEMBER — South India's Largest Student-Run Fest</p>
+                            </div>
+                            <span class="exp-duration">Jan 2025 — Present</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Engineered a centralized dispatch tracker for the 24/7 PR hub, resolving <strong>500+ tickets</strong> with a <strong>98% first-contact resolution rate</strong>.</li>
+                            <li>Directed end-to-end inbound/outbound logistics and transit scheduling for <strong>50+ key stakeholders</strong>, achieving <strong>100% arrival schedule adherence</strong>.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-visuals">
+                        <img src="FPR.jpeg" alt="FESTEMBER Event" class="exp-img-bottom">
+                        <video class="exp-img-top" autoplay loop muted playsinline>
+                            <source src="https://instagram.fmaa6-1.fna.fbcdn.net/o1/v/t2/f2/m86/AQPffSInBIFq9rvR65swkpVSq5fUY4b-_0r84W1BX5UswLX_PAXgN07bXz-t9cKrQHtOs0H88jNEVGPh9w6PZTZ2k_LUNU7ySlVGSHk.mp4?_nc_cat=104&_nc_oc=AdoqzNfFfSLU8kxb9eFYg3DRPEZfYzTV0Evw8jcOQfeB2sa5SiE6IiEfPnzLHfds8Xo&_nc_sid=5e9851&_nc_ht=instagram.fmaa6-1.fna.fbcdn.net&_nc_ohc=FXvdfNDOXeUQ7kNvwEbz6LE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc5NDEyOTc4NDI2MDI1NiwiYXNzZXRfYWdlX2RheXMiOjIyOCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8bcf4ead1defd5c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTQ2Q0M5RTdCMjlERTM5ODA5OEEzRDI0NjM4RjI5MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTY0NjUxNTMyMjI1Nzg3XzU5MTk5NTg4MDA5NDkyOTY3NTQubXA0FQICyAESACgAGAAbAogHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExFQAAJsCa-pPhz_YJFQIoAkMzLBdAPwAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=1ZpbUO6sMR7RfV7b2M_sLw&_nc_zt=28&_nc_ss=7a22e&oh=00_Af7ocYWGqdJUp6VSfXqzWaV6cSEv-T1j_SfxoXTXi79GPA&oe=6A011C29" type="video/mp4">
+                            <img src="https://via.placeholder.com/600x400/152336/e6edf3?text=Artist+Management" alt="Artist Management">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-card reveal-slide-up delay-300">
+                <div class="exp-layout">
+                    <div class="exp-content">
+                        <div class="exp-card-header">
+                            <div>
+                                <h3 class="exp-role">Manager, Cultural Council</h3>
+                                <p class="exp-org">NIT Trichy</p>
+                            </div>
+                            <span class="exp-duration">Nov 2025 — Present</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Oversaw logistics coordination, equipment scheduling, and operational compliance for events involving <strong>1,000+ participants</strong>, ensuring timely execution and smooth event management.</li>
+                            <li>Managed budget planning, resource allocation, and coordination across <strong>40+ student organisations</strong>, supporting efficient utilisation of funds, equipment, and operational resources.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-visuals">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiAPhWHM9TKJQeaATpnDvmWj0uTcIOOIMaZw&s" alt="Event Management" class="exp-img-bottom">
+<video class="exp-img-top" autoplay loop muted playsinline>
+                            <source src="https://instagram.fmaa6-1.fna.fbcdn.net/o1/v/t2/f2/m86/AQPkOKmlrtaALMDR4Nyb08BolOwQxXN9sievibyEjoLzVDQ04WxomKYZgaDkwVXpkinfWp98ljiSDvpHmXBVDcu8LenHcI1_vc1os8c.mp4?_nc_cat=108&_nc_oc=AdrdsgB5XqUa2e5M7UYV1UfRHG9PnXIRH-HV8exuw4tKgXJPCkhGfVKWzifYUfaHKlw&_nc_sid=5e9851&_nc_ht=instagram.fmaa6-1.fna.fbcdn.net&_nc_ohc=BdQ-Ubo5lIIQ7kNvwE7jydU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTI3Ni5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjE3OTU1NDA4MTY1MTA5MTc2LCJhc3NldF9hZ2VfZGF5cyI6MTcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7c829c8bed0b9b85&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FMzQ0MEE4OTFBNkY1OUI5NEZGRDRGODFEMUIyQUY4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY1NDY2NzA1QTMzMTFEQjUyQTg3QzRFQkYzNDAxQjk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACbw9tPXp5blPxUCKAJDMywXQEyiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ljOqGJ45AjaZi-YU10BuiQ&_nc_zt=28&_nc_ss=7a22e&oh=00_Af4bvlKHkD68WMSMJIlpYqQ_GwNcxA2Fh-15HBYGXzvmfw&oe=6A0100D5" type="video/mp4">
+                            <img src="https://via.placeholder.com/600x400/152336/e6edf3?text=Artist+Management" alt="Artist Management">
+                        </video>
+                                        </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-layout reveal-slide-up delay-100">
+                    <div class="project-content">
+                        <h3 class="project-name">OptiChain — SCM Optimizer</h3>
+                        <span class="project-tech">LLMs • Python • LangChain • Data Analytics</span>
+                        <span class="project-date">Apr 2026 — May 2026</span>
+                        <p class="project-desc">
+                            Architected an AI-driven supply chain assistant utilizing LangChain and LLMs to query and analyze the structured DataCo Smart Supply Chain dataset of <strong>180k+ shipments</strong>. Integrated natural language processing to automate complex SQL generation, reducing ad-hoc logistics reporting times by <strong>75%</strong>.
+                        </p>
+                        <a href="#" class="https://github.com/SAKTHIM-collab/OptiChain-SCM-Optimizer">View Code &rarr;</a>
+                    </div>
+                    <div class="project-gallery">
+                        <img src="optichain1.png" alt="OptiChain Dashboard" class="proj-img-main">
+                        <img src="optichain2.jpeg" alt="OptiChain Mobile" class="proj-img-sub">
+                    </div>
+                </div>
+
+                <div class="project-layout reveal-slide-up delay-200">
+                    <div class="project-content">
+                        <h3 class="project-name">RideNITT — Campus Ride-Sharing System</h3>
+                        <span class="project-tech">React • Node.js • PostgreSQL • Real-Time Matching</span>
+                        <span class="project-date">Jan 2025 — Mar 2025</span>
+                        <p class="project-desc">
+                            Built a campus-wide ride-sharing application to streamline daily transportation and reduce coordination inefficiencies. Developed backend and database systems to enable real-time ride matching, improving utilization of available transport capacity.
+                        </p>
+                        <a href="#" class="https://github.com/SAKTHIM-collab/RIDENITT">View Code &rarr;</a>
+                    </div>
+                    <div class="project-gallery">
+                        <img src="https://instagram.fmaa6-1.fna.fbcdn.net/v/t51.75761-15/491578287_18057698654143062_8212374914363890122_n.webp?_nc_cat=107&ig_cache_key=MzYxOTIzNDAwNTM3MDkzNjM1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=-iwmj2kpEQkQ7kNvwEER8if&_nc_oc=AdrqArbaYAf8YM3PD6b2sHoWPb9hHCUsjy8SAzXRFNQBt09X_QW6UDmZnVz1F3kmcHk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmaa6-1.fna&_nc_gid=A3EEFPrctlcfG5AP82z_Kg&_nc_ss=7a22e&oh=00_Af4ASXrj4pV_DrrwKzIB6TOxZM-g29Lg2aEwRhnoLHOE4A&oe=6A052391" alt="RideNITT Main" class="proj-img-main">
+                        <img src="ridenitt1.jpeg" alt="RideNITT Mobile" class="proj-img-sub proj-img-vertical">
+                    </div>
+                </div>
+                <div class="project-layout reveal-slide-up delay-300">
+    <div class="project-content">
+        <h3 class="project-name">RefineEdge — Chemical Process Optimizer</h3>
+        <span class="project-tech">TypeScript • Express.js • Supabase • PWA</span>
+        <span class="project-date">Feb 2026 — Mar 2026</span>
+        <p class="project-desc">
+            Developed a high-performance <strong>Progressive Web App (PWA)</strong> designed for real-time monitoring and optimization of chemical refinery parameters. 
+            Leveraged a <strong>TypeScript and Express.js</strong> backend with <strong>Supabase</strong> for secure, real-time data orchestration. 
+            Engineered the system to provide predictive insights into process efficiency, bridging the gap between industrial chemical engineering and modern full-stack architecture.
+        </p>
+                        <a href="#" class="https://github.com/SAKTHIM-collab/RefineEdge">View Code &rarr;</a>
+    </div>
+    <div class="project-gallery">
+        <img src="refineedge2.png" alt="RefineEdge Interface" class="proj-img-main">
+        <img src="refine.png" alt="RefineEdge Mobile PWA" class="proj-img-sub proj-img-vertical">
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal-slide-up delay-100">
+                    <h3 class="skill-cat-title">Programming & Querying</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" class="skill-icon"> Python
+                        </span>
+                        <span class="skill-tag">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" class="skill-icon"> PostgreSQL
+                        </span>
+                        <span class="skill-tag">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" class="skill-icon"> JavaScript
+                        </span>
+                        <span class="skill-tag">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="" class="skill-icon"> Shell
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="skill-category reveal-slide-up delay-200">
+                    <h3 class="skill-cat-title">Data Analytics & Modeling</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="" class="skill-icon"> Advanced Excel</span>
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="" class="skill-icon"> pandas</span>
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="" class="skill-icon"> NumPy</span>
+                        <span class="skill-tag">Power BI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-slide-up delay-300">
+                    <h3 class="skill-cat-title">Software & Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" class="skill-icon"> React</span>
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="" class="skill-icon"> Node.js</span>
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="" class="skill-icon"> FastAPI</span>
+                        <span class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="" class="skill-icon"> Tailwind CSS</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="certifications-area reveal-slide-up delay-400">
+                <h3 class="skill-cat-title" style="margin-top: 2rem;">Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-img-wrap">
+                            <img src="ML ALGO.jpg" alt="Machine Learning Algorithms" class="cert-img">
+                        </div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Machine Learning Algorithms</h4>
+                            <p class="cert-issuer">Great Learning</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-img-wrap">
+                            <img src="Screenshot 2026-05-09 201917.png" alt="Lean Six Sigma White Belt" class="cert-img">
+                        </div>
+                        <div class="cert-info">
+                            <h4 class="cert-title">Lean Six Sigma White Belt</h4>
+                            <p class="cert-issuer">Council for Six Sigma Certification (CSSC)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="section-container">
+            <div class="section-header reveal-fade-up">
+                <span class="section-tag">Connect</span>
+                <h2 class="section-title">Contact</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="contact-content reveal-slide-up delay-100">
+                <p class="contact-intro">
+                    Open to opportunities in supply chain analytics, operations, and process optimization.
+                    Reach out via the channels below.
+                </p>
+                <div class="contact-cards">
+                    <a href="tel:+918681945695" class="contact-card">
+                        <div class="contact-icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <span class="contact-label">Phone</span>
+                        <span class="contact-value">+91 8681945695</span>
+                    </a>
+                    <a href="https://linkedin.com/in/sakthi-m" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon-wrap">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </div>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">https://www.linkedin.com/in/sakthi-m-6593a4323/</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-disclaimer" style="font-size: 0.8rem; opacity: 0.7; max-width: 800px; margin: 0 auto 1.5rem auto; line-height: 1.5;">
+                <strong>Notice:</strong> Media featuring artist performances and large-scale event operations are included to demonstrate logistical coordination as respective POR. All media rights belong to the respective creators.
+            </p>
+            <p class="footer-text">&copy; 2026 Sakthi Murugesan K. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
